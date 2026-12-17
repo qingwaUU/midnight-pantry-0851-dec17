@@ -1,16 +1,43 @@
+"""Midnight Pantry Rescue entry: Lemon-Garlic Red Lentil Dal.
+
+Angle: leave the saturated peanut-noodle / chickpea / chilli-crisp /
+miso / tuna / pasta lanes (the previous miso-tuna bowl ranked mid-pack)
+for a nearly empty lane -- lemon dal with a garlic tadka. Red lentils
+need no soak and no stock, collapse in 12-14 minutes at an exact
+1:3.5 lentil-to-water ratio, and take their flavour from a 1-minute
+sizzling tempering plus lemon added off the heat. Every quantity,
+heat level and timing is stated so a bleary-eyed cook never guesses.
+"""
+
 import os
+from pathlib import Path
 
-TEXT = """Midnight Miso-Tuna Rice Bowl — 8 minutes, serves 1
-Ingredients: 250g microwave rice pouch; 145g tin tuna in oil, drained; 80g frozen peas; 1 tbsp white miso; 2 tsp soy sauce; 1 tsp each sesame oil, honey (or sugar) and rice vinegar (or lemon juice); 1 tsp chilli crisp; 1 tsp sesame seeds (optional).
-1. Whisk miso, soy, sesame oil, honey, vinegar and 2 tbsp hot water in your bowl until smooth.
-2. Microwave rice (about 2 minutes), adding peas for the final 60 seconds. Tip both, steaming, over the sauce.
-3. Flake tuna in large chunks on top; fold gently twice so the rice turns glossy but the tuna stays silky.
-4. Rest 1 minute, scatter chilli and sesame, eat from the bowl.
-Pro tip: Keep tuna off the heat (it turns chalky); dress the rice while steaming so the grains drink in the sauce.
-Swap: No miso? Use 1 tbsp peanut butter + 1 tsp extra soy. Leftover rice works too: 180g + 1 tbsp water, microwaved."""
+ENTRY = """Lemon-Garlic Red Lentil Dal - 15 min, one pot, serves 1
+No soak, no stock: lentils collapse under garlic oil.
 
-assert 600 <= len(TEXT) + 1 <= 1000, len(TEXT) + 1
+INGREDIENTS
+100g red lentils (1/2 cup), rinsed; 350ml water (1:3.5)
+1/2 tsp turmeric; 3/4 tsp salt; 1 tbsp oil/ghee
+1 tsp cumin seeds; 1/2 tsp mustard seeds (opt.)
+2 garlic cloves, sliced; 1 dried chilli or 1/4 tsp flakes
+1 tbsp lemon juice (1/2 lemon); toast/rice
 
-os.makedirs("/output", exist_ok=True)
-with open("/output/entry.txt", "w", encoding="utf-8") as f:
-    f.write(TEXT + "\n")
+METHOD
+1. Lentils, water, turmeric: boil, skim, simmer low, lid ajar, 12-14 min, stir twice, till falling apart.
+2. Salt in; whisk 20 sec: half creamy, half whole, pours like porridge. Splash water if stiff.
+3. Tadka: oil, pan, medium. Seeds 20 sec till popping; garlic+chilli 30-45 sec, pale gold.
+4. Pour sizzling oil over dal; lid 1 min. Lemon off heat. Taste: salt, then lemon.
+Pro tip: Pull garlic early - it cooks on in hot oil; browned is bitter. Lemon last stays bright.
+Swap: No lemon: 1 tsp vinegar. No mustard: double cumin. Leftovers: loosen, re-salt."""
+
+assert 600 <= len(ENTRY) <= 950, len(ENTRY)
+
+
+def main() -> None:
+    output = Path(os.environ.get("OUTPUT_PATH", "/output/entry.txt"))
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_text(ENTRY, encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()
