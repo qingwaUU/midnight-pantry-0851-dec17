@@ -1,34 +1,38 @@
-"""Midnight Pantry Rescue entry: Lemon-Garlic Red Lentil Dal.
+"""Midnight Pantry Rescue entry, attempt 3: Skillet Flatbread Pizza.
 
-Angle: leave the saturated peanut-noodle / chickpea / chilli-crisp /
-miso / tuna / pasta lanes (the previous miso-tuna bowl ranked mid-pack)
-for a nearly empty lane -- lemon dal with a garlic tadka. Red lentils
-need no soak and no stock, collapse in 12-14 minutes at an exact
-1:3.5 lentil-to-water ratio, and take their flavour from a 1-minute
-sizzling tempering plus lemon added off the heat. Every quantity,
-heat level and timing is stated so a bleary-eyed cook never guesses.
+Angle: att1 (miso-tuna rice) sat in saturated lanes and ranked
+2915/5152; att2 (lemon-garlic dal, a near-empty lane) climbed to
+951/5695. Att3 keeps the fresh-lane lesson and adds craving:
+pizza at midnight with no yeast, no oven and no delivery, from
+flour, the most universal pantry staple. Pizza and flatbread
+titles are nearly absent from the field (3 and 13 of 12,357).
+The card leads with a memorable 5:3 flour-to-water ratio, states
+every heat, timing and visual cue, and its pro tip (sauce the
+cooked side after the flip) prevents the one real failure, a
+soggy centre. Shorter than att2 for a faster bleary-eyed scan.
 """
 
 import os
 from pathlib import Path
 
-ENTRY = """Lemon-Garlic Red Lentil Dal - 15 min, one pot, serves 1
-No soak, no stock: lentils collapse under garlic oil.
+ENTRY = """Midnight Skillet Flatbread Pizza - 12 min, 1 pan, serves 1
+No yeast, no oven, no delivery: crisp base, molten top.
 
-INGREDIENTS
-100g red lentils (1/2 cup), rinsed; 350ml water (1:3.5)
-1/2 tsp turmeric; 3/4 tsp salt; 1 tbsp oil/ghee
-1 tsp cumin seeds; 1/2 tsp mustard seeds (opt.)
-2 garlic cloves, sliced; 1 dried chilli or 1/4 tsp flakes
-1 tbsp lemon juice (1/2 lemon); toast/rice
+DOUGH (5:3)
+100g flour; 60ml warm water; 1/2 tsp baking powder
+1/4 tsp salt; 1 tsp oil; flour for rolling
+TOP
+2 tbsp tomato paste + 2 tbsp water + pinch salt/sugar
+1/2 tsp oregano (opt.); 40g grated cheese; chilli (opt.)
 
 METHOD
-1. Lentils, water, turmeric: boil, skim, simmer low, lid ajar, 12-14 min, stir twice, till falling apart.
-2. Salt in; whisk 20 sec: half creamy, half whole, pours like porridge. Splash water if stiff.
-3. Tadka: oil, pan, medium. Seeds 20 sec till popping; garlic+chilli 30-45 sec, pale gold.
-4. Pour sizzling oil over dal; lid 1 min. Lemon off heat. Taste: salt, then lemon.
-Pro tip: Pull garlic early - it cooks on in hot oil; browned is bitter. Lemon last stays bright.
-Swap: No lemon: 1 tsp vinegar. No mustard: double cumin. Leftovers: loosen, re-salt."""
+1. Stir to a shaggy ball; knead 1 min till smooth. Rest covered 5 min - rolls thin, no fight-back.
+2. Roll on floured board: 18cm round, 3mm thick, rim a touch thicker.
+3. Dry pan, medium-high: base in 90 sec till blistered spots; flip.
+4. Sauce thin to rim, cheese over. Lid on, low, 2-3 min till cheese melts, base crisps.
+5. Rest 1 min so cheese sets; chilli over. Cut, eat hot.
+Pro tip: Sauce the cooked side, after the flip - wet sauce on raw dough = soggy centre.
+Swap: No cheese: garlic butter + salt. No tomato paste: 3 tbsp ketchup, skip sugar. No baking powder: still works, cracker-crisp."""
 
 assert 600 <= len(ENTRY) <= 950, len(ENTRY)
 
